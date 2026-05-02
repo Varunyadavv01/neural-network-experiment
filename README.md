@@ -1,6 +1,6 @@
 # Neural Network Experiments – README
-**Name: Puneet Kumar Gupta**
-**Roll No.: 2301010171**
+**Name: VARUN YADAV**
+**Roll No.: 2301010173**
 **Course: B. Tech CSE**
 ## Overview
 
